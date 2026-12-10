@@ -8,7 +8,7 @@
 > - The remaining dates have day and month swapped. The rows labelled "2010-01" to "2010-12" are all from 1–10 December 2010, and each "2011" month mixes transactions from across the year.
 > - The monthly "active customers" summed `1/COUNTIF` over each customer's lifetime rows, which does not count customers per month.
 >
-> As a result, the monthly trend, growth, volatility, retention (21.27%) and the January 2011 anomaly are artefacts of the import, and the totals describe a non-random 43% of the data. The project is being rebuilt from the original data with the correct date locale and true distinct customer counts. This repository is kept as a record of the error.
+> As a result, the monthly trend, growth, volatility, retention (21.27%) and the January 2011 anomaly are artefacts of the import, and the totals describe a non-random 43% of the data. The project was rebuilt as Online Retail CRM Analytics (December 2026) on UCI Online Retail II, which covers the same retailer from December 2009 to December 2011, with every date checked on load and customers counted per month: [repository](https://github.com/HarjiiBoss/online-retail-crm-analytics) · [project page](https://taofeeksalami.com/online-retail-crm-analytics/). This repository is kept as a record of the error.
 
 ![Dashboard](dashboard/dashboard_full_view.png)
 
